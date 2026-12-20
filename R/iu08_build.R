@@ -257,13 +257,12 @@ LAYOUT <- r"--(<!doctype html>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 {{basetag}}<title>{{title}}</title>
 <meta name="description" content="{{desc}}">
-<link rel="canonical" href="{{url}}">
+{{canon}}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="InteractUp">
 <meta property="og:title" content="{{title}}">
 <meta property="og:description" content="{{desc}}">
-<meta property="og:url" content="{{url}}">
-<meta property="og:image" content="{{base}}assets/img/og.png">
+{{ogurl}}<meta property="og:image" content="{{base}}assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="InteractUp: talk for thirty seconds, see how it landed">
@@ -295,8 +294,11 @@ page <- function(file, title, desc, body, scripts = character(0), ld = NULL, bas
   links <- paste0(vapply(NAV, function(n) sprintf('<a href="%s"%s>%s</a>', n[1], if (n[1] == file) ' aria-current="page"' else "", esc(n[2])), ""), collapse = "")
   sc <- paste0(sprintf('<script src="assets/js/%s" defer></script>', c(scripts, "site.js")), collapse = "\n")
   ldj <- if (is.null(ld)) "" else paste0('<script type="application/ld+json">', jsn(ld), "</script>\n")
+  ## the 404 page (the one with a base tag) is never a page of its own: no canonical address, and search engines are told to leave it out
+  u0 <- paste0(BASE, if (file == "index.html") "" else file)
   PAGES[[file]] <<- fill(LAYOUT, csp = CSP, basetag = if (base_tag) sprintf('<base href="%s">\n', BASE_PATH) else "", title = esc(title), desc = esc(desc),
-    url = paste0(BASE, if (file == "index.html") "" else file), base = BASE, ld = ldj, links = links, body = body, foot = FOOT, scripts = sc)
+    canon = if (base_tag) '<meta name="robots" content="noindex">' else sprintf('<link rel="canonical" href="%s">', u0),
+    ogurl = if (base_tag) "" else sprintf('<meta property="og:url" content="%s">\n', u0), base = BASE, ld = ldj, links = links, body = body, foot = FOOT, scripts = sc)
 }
 sec_head <- function(kicker, h2, p) sprintf('<div class="section-head"><div><span class="kicker">%s</span><h2>%s</h2></div><p>%s</p></div>', kicker, h2, p)
 
