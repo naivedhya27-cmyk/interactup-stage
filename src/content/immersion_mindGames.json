@@ -1,0 +1,72 @@
+[
+ {
+  "title": "The Sealed Brief",
+  "cat": "strategy",
+  "focus": "Information-Based Strategy",
+  "fit": "All Disciplines",
+  "desc": "Teams decode incomplete briefs under shifting constraints to formulate a coherent, defensible strategy."
+ },
+ {
+  "title": "Blind Commander",
+  "cat": "leadership",
+  "focus": "Communication & Coordination",
+  "fit": "Management & Engineering",
+  "desc": "Tests clarity, trust, and precision when operational instructions must flow without direct visual contact."
+ },
+ {
+  "title": "Survival Simulation",
+  "cat": "strategy",
+  "focus": "Resource Management",
+  "fit": "All Disciplines",
+  "desc": "Forces rapid prioritisation of scarce assets when every allocation carries an immediate trade-off."
+ },
+ {
+  "title": "Build Under Pressure",
+  "cat": "technical",
+  "focus": "Creative & Technical Execution",
+  "fit": "Engineering & Design",
+  "desc": "Combines rapid ideation with hands-on structural or workflow prototyping against a ticking clock."
+ },
+ {
+  "title": "The Great Negotiation",
+  "cat": "leadership",
+  "focus": "Strategic Decision-Making",
+  "fit": "Management, Law & Policy",
+  "desc": "Multi-party negotiation where teams balance competition, alliances, and InteractUp Credits."
+ },
+ {
+  "title": "The Final Code",
+  "cat": "strategy",
+  "focus": "Observation & Logic",
+  "fit": "All Disciplines",
+  "desc": "High-stakes analytical puzzle requiring sharp observation, pattern recognition, and teamwork."
+ },
+ {
+  "title": "The Market Pulse",
+  "cat": "technical",
+  "focus": "Quantitative & Pricing",
+  "fit": "Commerce & Management",
+  "desc": "Data-driven market simulation testing unit economics, demand forecasting, and margin strategy."
+ },
+ {
+  "title": "Digital & Tech Sprint",
+  "cat": "technical",
+  "focus": "Applied Technical Thinking",
+  "fit": "Computer Science & STEM",
+  "desc": "Teams architect a rapid digital workflow or AI-assisted solution for a real urban challenge."
+ },
+ {
+  "title": "Crisis Room Simulation",
+  "cat": "leadership",
+  "focus": "Crisis Leadership",
+  "fit": "Management & Media",
+  "desc": "Simulated PR, operational, and stakeholder emergencies requiring calm, decisive action."
+ },
+ {
+  "title": "Boardroom Ethics Dilemma",
+  "cat": "leadership",
+  "focus": "Ethical Judgement",
+  "fit": "Law, Policy & MBA",
+  "desc": "Evaluates principled decision-making when commercial incentives clash with stakeholder trust."
+ }
+]

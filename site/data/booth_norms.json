@@ -1,0 +1,35 @@
+{
+  "source": "81 LibriSpeech clean validation readings by 39 readers (CC BY 4.0), measured by this same script",
+  "made": "2026-12-21",
+  "calibration": 1.1129,
+  "articulationRate": {
+    "p10": 3.9937,
+    "p50": 4.8645,
+    "p90": 5.703,
+    "n": 81
+  },
+  "pauseShare": {
+    "p10": 0,
+    "p50": 0.0899,
+    "p90": 0.1711,
+    "n": 81
+  },
+  "pitchSd": {
+    "p10": 1.466,
+    "p50": 2.6585,
+    "p90": 4.1223,
+    "n": 81
+  },
+  "loudnessSd": {
+    "p10": 2.6772,
+    "p50": 3.7252,
+    "p90": 5.8106,
+    "n": 81
+  },
+  "speechShare": {
+    "p10": 0.7754,
+    "p50": 0.8645,
+    "p90": 0.9636,
+    "n": 81
+  }
+}

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://www.interactup.in https://interactup.in; media-src 'self' blob: https://www.interactup.in https://interactup.in; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>The 30-second speaking booth and free clubs · InteractUp</title>
+<meta name="description" content="Talk for thirty seconds and get a card with your pace, pauses and pitch movement against fluent readers, scored on your device. Then join InteractUp's free clubs.">
+<link rel="canonical" href="https://naivedhya27-cmyk.github.io/interactup-stage/students.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="InteractUp">
+<meta property="og:title" content="The 30-second speaking booth and free clubs · InteractUp">
+<meta property="og:description" content="Talk for thirty seconds and get a card with your pace, pauses and pitch movement against fluent readers, scored on your device. Then join InteractUp's free clubs.">
+<meta property="og:url" content="https://naivedhya27-cmyk.github.io/interactup-stage/students.html">
+<meta property="og:image" content="https://naivedhya27-cmyk.github.io/interactup-stage/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="InteractUp: talk for thirty seconds, see how it landed">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#5b21b6">
+<link rel="icon" type="image/png" sizes="96x96" href="assets/img/interactup-logo-96.png">
+<link rel="apple-touch-icon" href="assets/img/interactup-logo-192.png">
+<link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/interactup-logo-96.png" width="38" height="38" alt=""> InteractUp</a>
+<nav class="nav" aria-label="Main"><a href="students.html" aria-current="page">Students</a><a href="colleges.html">Colleges</a><a href="partners.html">Companies</a><a href="community.html">Events &amp; gallery</a><a href="proof.html">Numbers</a><a class="btn small-btn" href="students.html#booth">Try the booth</a></nav>
+<details class="menu"><summary>Menu</summary><nav class="menu-panel" aria-label="Site menu"><a href="students.html" aria-current="page">Students</a><a href="colleges.html">Colleges</a><a href="partners.html">Companies</a><a href="community.html">Events &amp; gallery</a><a href="proof.html">Numbers</a><a href="students.html#booth">Try the booth</a></nav></details>
+</div></header>
+<main id="main">
+<section class="hero compact"><div class="wrap">
+<span class="kicker">The 30-second booth</span>
+<h1>Talk for thirty seconds. <span class="turn">See how it landed.</span></h1>
+<p class="lead">Pick a topic, press start and talk. A seat in the hall fills for every syllable. When you stop, a card shows your pace, your pauses and how much your voice rose and fell, next to where fluent readers sit, and names the InteractUp session that works on what you need. The recording is scored inside this page and never uploaded.</p>
+</div></section>
+<section class="flush-top"><div class="wrap booth" id="booth">
+<div>
+<h2 class="visually-hidden">The booth</h2>
+<p class="small">Your topic</p>
+<div class="topic"><q id="topic-text">Why pineapple on pizza is a masterclass in corporate casing strategy</q></div>
+<div class="actions"><button class="btn ghost small-btn" id="btn-topic" type="button">Another topic</button></div>
+<div class="field own"><label for="own-topic">Or talk about your own topic</label><input id="own-topic" type="text" maxlength="140" autocomplete="off" placeholder="Type it here, or leave this empty"></div>
+<div class="timer"><span id="timer-num">30</span><small>seconds</small></div>
+<div class="level" aria-hidden="true"><i id="level-bar"></i></div>
+<div class="actions"><button class="btn" id="btn-start" type="button">Start talking</button><button class="btn ink" id="btn-stop" type="button" hidden>Stop and score</button></div>
+<p class="status-line" id="booth-status" role="status" aria-live="polite">Your browser asks for the microphone only when you press start.</p>
+<noscript><p class="notice">The booth needs JavaScript. Everything else on this site works without it.</p></noscript>
+<figure class="stage"><canvas id="booth-stage" width="880" height="605" role="img" aria-label="A hall of seats that fills one seat per syllable"></canvas>
+<figcaption class="stage-caption"><span class="count" id="booth-count">0 seats</span><span>one seat per syllable</span></figcaption></figure>
+<div class="samples"><p><b>No microphone to hand?</b> Hear a public reading scored the same way, seat by seat.</p>
+<div class="actions"><button class="btn ghost small-btn" type="button" data-sample="0">Reader 3575, 12 s</button><button class="btn ghost small-btn" type="button" data-sample="1">Reader 4077, 13 s</button><button class="btn ghost small-btn" type="button" data-sample="2">Reader 5639, 13 s</button></div><audio id="sample-audio" preload="none"></audio></div>
+</div>
+<div>
+<div id="card-area" hidden><article class="paper" id="card" aria-live="polite"></article>
+<div class="actions card-actions"><button class="btn" id="btn-png" type="button">Save the card as a picture</button><a class="btn ghost" href="#booth">Go again</a></div></div>
+<article class="paper how-card" id="how">
+<div class="doc-head"><div><div class="small">What the card measures</div><h3>Five things a listener hears</h3></div><img src="assets/img/interactup-logo-96.png" alt="" width="46" height="46"></div>
+<div class="table-wrap"><table class="plain"><thead><tr><th>Measure</th><th>Fluent readers</th><th>Outside it, try</th></tr></thead><tbody>
+<tr><td><span class="t-title">Pace</span><span class="t-sub">syllables a second, while speaking</span></td><td><span class="fill">4.0 to 5.7</span></td><td>Fluency Sessions</td></tr>
+<tr><td><span class="t-title">Pauses</span><span class="t-sub">share of the talk spent silent</span></td><td><span class="fill">up to 17%</span></td><td>Mind Nutrients, weekend showcases</td></tr>
+<tr><td><span class="t-title">Rise and fall</span><span class="t-sub">semitones round your middle pitch</span></td><td><span class="fill">1.5 or more</span></td><td>Theatre &amp; Creative Arts</td></tr>
+<tr><td><span class="t-title">Loudness swing</span><span class="t-sub">dB from syllable to syllable</span></td><td><span class="fill">up to 5.8 dB</span></td><td>Theatre &amp; Creative Arts</td></tr>
+<tr><td><span class="t-title">Voice</span><span class="t-sub">share of the time with voice in it</span></td><td><span class="fill">78% or more</span></td><td>Weekend showcases</td></tr>
+</tbody></table></div>
+<p class="small">A take that is too short, too quiet, too noisy or distorted is flagged and not scored, so a bad room never reads as a bad speaker.</p>
+<span class="hand" aria-hidden="true">bands from 81 public readings</span>
+</article>
+<div class="history" id="history" hidden><h3>Your last tries, kept on this device only</h3>
+<div class="table-wrap"><table class="plain"><thead><tr><th>When</th><th class="num">In band</th><th class="num">Pace</th><th class="num">Pauses</th><th class="num">Rise and fall</th><th class="num">Voice</th></tr></thead><tbody></tbody></table></div>
+<button class="linkish" id="btn-clear-history" type="button">Clear this list</button></div>
+</div>
+</div>
+<script type="application/json" id="topics-data">["Why pineapple on pizza is a masterclass in corporate casing strategy","How to explain LinkedIn personal branding to your traditional grandmother","Should standard university degrees be replaced by startup casing chapter matches?","Why making friends at a wellness lounge beats transactional professional networking","How impromptu public speaking conquered my stage fear in less than 3 days","The operations strategy behind running a viral virtual Gen-Z community hub","Why soft skills and emotional wellness are the ultimate modern hard skills","If you had to launch a startup with the peer sitting next to you, what would you co-create?","Why students across every branch should dump transactional card-swapping for authentic wellness chapter circles","How modern theatre and script-reading help builders overcome speaking anxiety"]</script>
+</section>
+<section id="accuracy"><div class="wrap">
+<div class="section-head"><div><span class="kicker">How well it counts</span><h2>Tested on 40 readers it had never heard</h2></div><p>The booth finds syllables from the sound alone, so the test compares its count with a pronouncing dictionary’s count of the words actually read. On 120 readings by 40 readers held back until the end, the two counts move together at r = 0.98 with 11.8% average error, and the speech-rate error is 24% lower than always guessing the average rate.</p></div>
+<div class="table-wrap"><table class="plain stack wrap-head"><caption>Speech-rate errors are in syllables a second. Readings from LibriSpeech (CC BY 4.0); true counts from the CMU Pronouncing Dictionary.</caption><thead><tr><th class="set-col">Set</th><th class="num">Syllable count against the dictionary</th><th class="num">Average count error</th><th class="num">Speech-rate error</th><th class="num">Always guessing the average rate</th></tr></thead><tbody><tr><td data-label="Set"><span class="t-title">Tuning readers</span><span class="t-sub">120 readings by 40 readers; the settings were chosen on them, so these figures flatter the booth</span></td><td class="num" data-label="Syllable count against the dictionary">r = 0.99</td><td class="num" data-label="Average count error">10.5%</td><td class="num" data-label="Speech-rate error">0.39</td><td class="num" data-label="Always guessing the average rate">0.58</td></tr><tr><td data-label="Set"><span class="t-title">One reader</span><span class="t-sub">73 readings by 1 reader; many readings in the same voice</span></td><td class="num" data-label="Syllable count against the dictionary">r = 0.99</td><td class="num" data-label="Average count error">9.4%</td><td class="num" data-label="Speech-rate error">0.30</td><td class="num" data-label="Always guessing the average rate">0.57</td></tr><tr><td data-label="Set"><span class="t-title">Held-out readers</span><span class="t-sub">120 readings by 40 readers; never used to choose or fit anything</span></td><td class="num" data-label="Syllable count against the dictionary">r = 0.98</td><td class="num" data-label="Average count error">11.8%</td><td class="num" data-label="Speech-rate error">0.44</td><td class="num" data-label="Always guessing the average rate">0.59</td></tr></tbody></table></div>
+<div class="cols-2 block-gap">
+<div><h3>Where it falls short</h3><ul class="prose-list"><li>11 of the 40 held-out readers come out more than 10% off their true average rate.</li><li>It was tested on English audiobook readings by adults. The bands describe fluent reading, which is not the same as good speaking.</li><li>It is a practice tool, not a clinical one. It does not hear words, so it cannot count “um”s or judge grammar.</li></ul></div>
+<div><h3>What keeps it fair</h3><ul class="prose-list"><li>Takes that are too short, too quiet, too noisy or distorted are flagged and not scored.</li><li>This page runs the very file the test ran: score.js, sha256 d13601c0e5b2….</li><li>The method, and the source of every number on this site, are on the <a href="proof.html#booth-test">numbers page</a>.</li></ul></div>
+</div>
+</div></section>
+<section id="programmes" class="tint"><div class="wrap">
+<div class="section-head"><div><span class="kicker">After the booth</span><h2>Free clubs and sessions to join</h2></div><p>Every reason on your card points to one of these. Most are free, and each one says what it costs.</p></div>
+<div class="programmes"><article class="programme" id="p-connect-circle"><h3>Connect Circle</h3><p class="meta">Free · Bi-weekly</p><p>A heartfelt peer-to-peer circle focused on emotional support, social wellness, and deep human bonds. Turning strangers into a supportive family.</p><p class="small">Curated peer connects, bi-weekly online wellness catch-ups, offline social meetups, lifetime supportive friendships, 100% free.</p><a href="https://forms.gle/EJ5njy2RpcLyCZdo7" rel="noopener" target="_blank">Apply on the form</a></article><article class="programme" id="p-fluency-sessions"><h3>Fluency Sessions</h3><p class="meta">Free Coaching · Weekly batches</p><p>Interactive, small-group sessions led by certified trainer Mrs. Shweta Shukla to eliminate public speaking anxiety and stage fear.</p><p class="small">3 intensive training slots (Mon, Wed, Fri), impromptu speaking games, active body language tutoring, verified winner badges.</p><a href="https://forms.gle/SZy3e6jAoV2F4b1NA" rel="noopener" target="_blank">Apply on the form</a></article><article class="programme" id="p-linkedin-branding"><h3>LinkedIn Personal Branding</h3><p class="meta">Paid (2500 Rs) · Lifetime Access</p><p>A collaborative, ego-free mastermind group to build organic LinkedIn visibility, create confident personal brands, and upskill.</p><p class="small">Organic feed boosting support, detailed profile header audits, algorithm updates, joint mastermind sessions, lifetime career alliances.</p><a href="https://lnkd.in/dD9iUi76" rel="noopener" target="_blank">Join on LinkedIn</a></article><article class="programme" id="p-mind-nutrients"><h3>Mind Nutrients</h3><p class="meta">Invite Only · Weekly Sessions</p><p>An invite-only peer-learning network where student builders take turns teaching complex modern topics (AI, personal growth) to the group.</p><p class="small">Fast-track 6 complex topics in 1 hour weekly, refine presentation skills, practice structuring thoughts, build lifelong intellectual bonds.</p><a href="https://forms.gle/HPDf9FKAobU9k91t7" rel="noopener" target="_blank">Apply on the form</a></article><article class="programme" id="p-startup-group"><h3>Start-Up Group</h3><p class="meta">Free · Weekly check-ins</p><p>A collaborative launchpad for early-stage student founders to tackle operational blocks, brainstorm ideas, and co-build.</p><p class="small">Mentorship directories, fundraising strategy worksheets, co-founder matchmaker, active operational accountability partners.</p><a href="https://wa.me/918383848516?text=Hi!%20I'm%20interested%20in%20joining%20the%20InteractUp%20Start-Up%20Group." rel="noopener" target="_blank">Join on WhatsApp</a></article><article class="programme" id="p-blueprint-syndicate"><h3>Blueprint Syndicate</h3><p class="meta">Free Partner Program · Execution-based</p><p>Join our core team as partners to collaboratively co-create, structure, and launch new community projects and initiatives.</p><p class="small">Direct core-team operations experience, premium portfolio-building projects, leadership mentorship, shaping grassroots community growth.</p><a href="https://forms.gle/HYiU5XBBmQqhFTzx6" rel="noopener" target="_blank">Apply on the form</a></article><article class="programme" id="p-theatre-group"><h3>Theatre &amp; Creative Arts</h3><p class="meta">Free · Weekend practice</p><p>Our creative theatre collective built for scriptwriters, actors, and artists to express their voices and conquer speaking anxiety.</p><p class="small">Virtual script workshops, creative performance rounds, body language exercises, a fun and welcoming community of creatives.</p><a href="https://forms.gle/PW6s6u4vn4RMKpxs8" rel="noopener" target="_blank">Apply on the form</a></article><article class="programme" id="p-interactup-social"><h3>InteractUp Social</h3><p class="meta">Free Impact Group · Monthly projects</p><p>Our grassroots social welfare arm dedicated to organizing donation drives, youth mental health support, and community service.</p><p class="small">Local volunteer chapters, leadership roles, organic networking, certified community welfare badges.</p><a href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener" target="_blank">Join on WhatsApp</a></article><article class="programme" id="p-weekend-sessions"><h3>Weekend Active Showcases</h3><p class="meta">Free Community · Every Weekend</p><p>Interactive weekend debates, speech contests, and open fluency rounds. Your direct gateway to the exclusive community Inner Circle.</p><p class="small">Weekly speech and debate challenges, guest speaker workshops, verified winner certificates, unlock exclusive Inner Circle status.</p><a href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener" target="_blank">Join on WhatsApp</a></article></div>
+<h3 class="also">Also at InteractUp</h3>
+<div class="programmes"><article class="programme"><h3>Mock Interviews &amp; Contests</h3><p>Mock interviews, national speaking competitions, and peer learning across every academic stream to build real-world confidence.</p><a href="community.html#events">See the contests</a></article><article class="programme"><h3>InteractUp Professionals</h3><p>Cross-industry networking meetups where working professionals and leaders share job opportunities, referrals, transitions, and insights.</p><a href="community.html#join">Join a city meetup</a></article><article class="programme"><h3>InspireTalk (Leadership)</h3><p>Exclusive speaker sessions where industry leaders, VPs, and founders share candid execution playbooks and career lessons.</p><a href="community.html#gallery">See past talks</a></article><article class="programme"><h3>InteractUp International</h3><p>Monthly international youth conferences uniting delegates across countries for global dialogue, summits, and cross-border exchanges.</p><a href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener" target="_blank">Ask on the community WhatsApp</a></article><article class="programme"><h3>Live Projects</h3><p>Multi-city industry assignments including stock audits, mystery &amp; fixed asset audits, market research, and direct corporate collaborations.</p><a href="partners.html">See the six tracks</a></article></div>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="index.html"><img src="assets/img/interactup-logo-96.png" width="38" height="38" alt=""> InteractUp</a>
+<p>A free public-speaking and leadership community for students across every discipline: weekly practice, live projects, and a New Delhi immersion for colleges.</p></div>
+<div><h2>Students</h2><ul><li><a href="students.html#booth">The 30-second booth</a></li><li><a href="students.html#programmes">Free clubs and sessions</a></li><li><a href="community.html#events">Contests on Unstop</a></li></ul></div>
+<div><h2>Colleges and companies</h2><ul><li><a href="colleges.html#proposal">Immersion proposal</a></li><li><a href="colleges.html#chapter">Campus chapter</a></li><li><a href="partners.html#brief">Live-project brief</a></li></ul></div>
+<div><h2>Talk to InteractUp</h2><ul><li><a href="https://wa.me/918383848516" rel="noopener">WhatsApp +91 83838 48516</a></li><li><a href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener">The community WhatsApp</a></li><li><a href="https://www.linkedin.com/company/interactup/" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/interactup/" rel="noopener">Instagram</a></li><li><a href="https://www.interactup.in/" rel="noopener">interactup.in</a></li></ul></div>
+</div>
+<div class="fine"><span>© <span id="year">2026</span> InteractUp. Programmes, prices and photos are InteractUp’s own, from interactup.in.</span><span>A reimagined interactup.in, made by Scholar Scribe for the InteractUp Nexus challenge on Unstop. Booth recordings never leave your device.</span></div>
+</div></footer>
+<script src="assets/js/score.js" defer></script>
+<script src="assets/js/stage.js" defer></script>
+<script src="assets/js/booth.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

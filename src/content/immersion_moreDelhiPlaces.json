@@ -1,0 +1,37 @@
+[
+ {
+  "name": "Connaught Place",
+  "tag": "Commercial Hub",
+  "desc": "Premier business, retail, and architectural centre in the heart of New Delhi."
+ },
+ {
+  "name": "Janpath Market",
+  "tag": "Street Market",
+  "desc": "Vibrant street-market environment ideal for real-world negotiation and observation."
+ },
+ {
+  "name": "Pradhanmantri Sangrahalaya",
+  "tag": "Intellectual Hub",
+  "desc": "Interactive national museum chronicling modern Indian governance and leadership."
+ },
+ {
+  "name": "National Museum",
+  "tag": "Cultural Archive",
+  "desc": "Curated galleries spanning five millennia of art, history, and civilisational heritage."
+ },
+ {
+  "name": "Dilli Haat",
+  "tag": "Craft & Enterprise",
+  "desc": "Open-air craft bazaar showcasing regional artisans, micro-enterprise, and culinary diversity."
+ },
+ {
+  "name": "Lodhi Garden",
+  "tag": "Heritage Park",
+  "desc": "15th-century architectural park suited to outdoor reflection and group engagement."
+ },
+ {
+  "name": "Purana Qila & Rajghat",
+  "tag": "Historical Circuit",
+  "desc": "Additional heritage and memorial destinations tailored to your department's focus."
+ }
+]

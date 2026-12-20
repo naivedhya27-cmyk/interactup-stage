@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://naivedhya27-cmyk.github.io/interactup-stage/sitemap.xml

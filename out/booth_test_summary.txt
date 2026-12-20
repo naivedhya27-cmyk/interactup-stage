@@ -1,0 +1,27 @@
+Speaking score accuracy test, 21 Dec 2026 01:46. Script: site/assets/js/score.js (sha256 d13601c0e5b24161effb33f60a37b618c740d4b69b43048a2e864e012aa838f5), run in V8; settings {"rate":16000,"silenceDb":-25,"minDipDb":2,"minPause":0.3,"minSounding":0.1,"hop":0.01,"intensityMinPitch":50,"pitchFloor":30,"pitchCeiling":450,"voicingThreshold":0.45,"silenceThreshold":0.03,"octaveCost":0.01,"longPause":1,"band":null}.
+Scale factor fitted on dev only: k = 1.1129 (dictionary syllables / syllables found).
+
+dev set: 120 clips, 40 readers
+  syllables per clip: r = 0.987, mean absolute error 2.53, bias +0.00, mean absolute % error 10.5%
+  speech rate: r = 0.755, mean absolute error 0.385 syll/s, bias -0.033; constant-rate baseline 0.584 syll/s
+  within 10% of the dictionary count: 61% of clips; flags on these clean clips: 39
+
+single set: 73 clips, 1 readers
+  syllables per clip: r = 0.989, mean absolute error 1.87, bias +0.08, mean absolute % error 9.4%
+  speech rate: r = 0.812, mean absolute error 0.304 syll/s, bias -0.014; constant-rate baseline 0.565 syll/s
+  within 10% of the dictionary count: 58% of clips; flags on these clean clips: 19
+
+test set: 120 clips, 40 readers (held out: never used to choose or fit anything)
+  syllables per clip: r = 0.984, mean absolute error 3.12, bias -0.48, mean absolute % error 11.8%
+  speech rate: r = 0.665, mean absolute error 0.444 syll/s, bias -0.058; constant-rate baseline 0.587 syll/s
+  within 10% of the dictionary count: 53% of clips; flags on these clean clips: 29
+
+Per reader (test, 40 readers): r of mean rates = 0.717; readers off by more than 10%: 11
+
+Reference bands (10th / 50th / 90th percentile; dev clips with 3 s or more of speech, n = 81):
+  articulationRate  3.994 / 4.864 / 5.703
+  pauseShare        0.000 / 0.090 / 0.171
+  pitchSd           1.466 / 2.659 / 4.122
+  loudnessSd        2.677 / 3.725 / 5.811
+  speechShare       0.775 / 0.865 / 0.964
+Run time: 34 s for 313 clips.

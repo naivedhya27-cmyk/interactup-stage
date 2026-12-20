@@ -1,0 +1,62 @@
+{
+ "home": {
+  "title": "InteractUp — Free Global Public Speaking, Debate & Leadership Community",
+  "desc": "Free global public speaking & leadership community. Overcome stage fear, practice impromptu speaking and live debates online, and grow with 6,000+ speakers worldwide.",
+  "path": "/"
+ },
+ "booth": {
+  "title": "30-Second Speaker Booth — Free Impromptu Public Speaking Practice | InteractUp",
+  "desc": "Practice impromptu public speaking free online with real-time speech pacing, filler-word tracking, and stage confidence diagnostics.",
+  "path": "/booth"
+ },
+ "immersion": {
+  "title": "University Immersion Programme — Experiential Leadership | InteractUp",
+  "desc": "Interactive campus immersion cohorts combining public speaking, case sprints, leadership workshops, and cross-cultural exchange.",
+  "path": "/immersion"
+ },
+ "gallery": {
+  "title": "Live Experience Gallery — Public Speaking & Debate Highlights | InteractUp",
+  "desc": "Watch speakers, Turncoat debaters, Mock Press rounds, and global community sessions across InteractUp.",
+  "path": "/gallery"
+ },
+ "streak": {
+  "title": "Certificate Streak System — Public Speaking Consistency | InteractUp",
+  "desc": "Build daily public speaking momentum, fluency streaks, and verified communication leadership badges.",
+  "path": "/streak"
+ },
+ "matchmaker": {
+  "title": "Circle Matchmaker — Find Your Global Speaking & Career Circle | InteractUp",
+  "desc": "Match into supportive public speaking clubs, Connect Circles, debate teams, and leadership cohorts.",
+  "path": "/matchmaker"
+ },
+ "announcements": {
+  "title": "Announcements & Newsletters — Public Speaking Competitions | InteractUp",
+  "desc": "Latest updates on global public speaking championships, speaker talks, and community initiatives.",
+  "path": "/announcements"
+ },
+ "committee": {
+  "title": "National Core Committee — Student & Leadership Directory | InteractUp",
+  "desc": "Meet the Core Committee driving global public speaking fluency, live corporate projects, and campus chapters.",
+  "path": "/committee"
+ },
+ "committee-benefits": {
+  "title": "Core Committee Benefits & Global Exposure | InteractUp",
+  "desc": "Explore leadership pathways, international delegation exposure, and verified recognition on InteractUp.",
+  "path": "/committee-benefits"
+ },
+ "startup": {
+  "title": "Startup Launchpad & Funding Expos | InteractUp",
+  "desc": "Pitch decks, startup funding expos, product prototyping, and entrepreneur networking for builders.",
+  "path": "/startup"
+ },
+ "nutrients": {
+  "title": "Mind Nutrients — AI Workflows, Valuation & Strategy | InteractUp",
+  "desc": "High-leverage workshops on AI skills, corporate strategy, valuation, and practical communication.",
+  "path": "/nutrients"
+ },
+ "impact": {
+  "title": "Our Impact & Global Reach — 6,000+ Members | InteractUp",
+  "desc": "Discover InteractUp's measurable community impact across public speaking, social welfare, campus chapters, and live projects.",
+  "path": "/impact"
+ }
+}

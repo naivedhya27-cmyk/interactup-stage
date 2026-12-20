@@ -1,0 +1,32 @@
+[
+ {
+  "name": "India Gate",
+  "tag": "National Landmark",
+  "desc": "Iconic civic monument along Kartavya Path offering historical context and evening reflection.",
+  "img": "(data uri dropped)"
+ },
+ {
+  "name": "Qutub Minar",
+  "tag": "UNESCO World Heritage",
+  "desc": "12th-century sandstone tower and archaeological complex showcasing Delhi's architectural evolution.",
+  "img": "(data uri dropped)"
+ },
+ {
+  "name": "Humayun's Tomb",
+  "tag": "UNESCO World Heritage",
+  "desc": "Celebrated Mughal garden-tomb architecture providing rich historical and design perspective.",
+  "img": "(data uri dropped)"
+ },
+ {
+  "name": "Lotus Temple",
+  "tag": "Architectural Icon",
+  "desc": "Expressionist white marble landmark surrounded by reflecting pools and quiet landscaped grounds.",
+  "img": "(data uri dropped)"
+ },
+ {
+  "name": "Red Fort (Lal Qila)",
+  "tag": "UNESCO World Heritage",
+  "desc": "Historic Mughal citadel and national symbol of India's heritage (subject to itinerary timing).",
+  "img": "(data uri dropped)"
+ }
+]

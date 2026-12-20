@@ -1,0 +1,38 @@
+{
+ "mystery-audit": {
+  "status": "✓ Past Live Project • Pan-India",
+  "cohort": "Pan-India Multidisciplinary Cohort",
+  "title": "Mystery Audit",
+  "desc": "On-ground customer experience evaluations, branch service-quality checks, and compliance reporting executed seamlessly across multiple Indian cities by trained student & campus observers."
+ },
+ "fixed-asset-audit": {
+  "status": "✓ Past Live Project • Pan-India",
+  "cohort": "Pan-India Audit & Operations Taskforce",
+  "title": "Fixed Asset Audit",
+  "desc": "Physical asset verification, asset tagging, serial reconciliation, and branch condition reporting executed across distributed corporate offices, clinics, and retail locations."
+ },
+ "stock-audit": {
+  "status": "✓ Past Live Project • Pan-India",
+  "cohort": "Trained Pan-India Field Audit Teams",
+  "title": "Stock Audit",
+  "desc": "Physical inventory counting, SKU-level reconciliation, expiry/damage checks, and warehouse verification conducted across regional hubs with disciplined reporting."
+ },
+ "market-research": {
+  "status": "★ Pan-India Live Project Track",
+  "cohort": "45+ Campus Research Network",
+  "title": "Pan-India Market & Youth Research",
+  "desc": "Structured primary field surveys, retail shelf-checks, competitor benchmarking, and authentic Gen-Z / campus consumer insights gathered across Tier-1, Tier-2 & Tier-3 cities."
+ },
+ "campus-activation": {
+  "status": "★ Pan-India Live Project Track",
+  "cohort": "National Corporate & Skill Teams",
+  "title": "Campus Activation & Youth Awareness",
+  "desc": "High-trust youth awareness campaigns, campus ambassador sprints, product sampling, and interactive workshops reaching 6,000+ community members across premier Indian colleges."
+ },
+ "managed-competitions": {
+  "status": "★ Pan-India Live Project Track",
+  "cohort": "Turnkey Competition Operations",
+  "title": "Managed Corporate Competitions",
+  "desc": "End-to-end execution of flagship national case challenges, pitch battles, and talent scouting contests—from problem design and campus outreach to industry jury panels."
+ }
+}

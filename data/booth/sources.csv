@@ -1,0 +1,3 @@
+"url","file","bytes","sha256","read_at"
+"https://huggingface.co/datasets/hf-internal-testing/librispeech_asr_dummy/resolve/main/clean/validation-00000-of-00001.parquet","./data/booth/librispeech_dummy_validation.parquet",9192059,"4e69a06fa5edc90921e5e7e39a7084881f8b3ed9c805c574f4f39c6fde27c603","2026-12-21 01:35 IST"
+"https://raw.githubusercontent.com/cmusphinx/cmudict/master/cmudict.dict","./data/booth/cmudict.dict",3618488,"81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22","2026-12-21 01:35 IST"

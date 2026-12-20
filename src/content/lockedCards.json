@@ -1,0 +1,27 @@
+[
+ {
+  "id": "vault-card-completion",
+  "name": "Certificate of Completion",
+  "req": "Unlocks automatically upon reaching the end of your official tenure cycle."
+ },
+ {
+  "id": "vault-card-lor",
+  "name": "Letter of Recommendation (LOR)",
+  "req": "Authored and signed based strictly on high performance and positive appreciation standing during tenure."
+ },
+ {
+  "id": "vault-card-alumni",
+  "name": "Executive Alum Guild",
+  "req": "Unlocks post-tenure upon successful tenure completion."
+ },
+ {
+  "id": "vault-card-board-share",
+  "name": "Board Share & 20-Year Endowment",
+  "req": "Annual payouts for 20 years from the Board Fund. Allocation tier is based on net appreciation points, tenure, and zero-infraction standing."
+ },
+ {
+  "id": "vault-card-many-more",
+  "name": "Many More Sovereign Perks",
+  "req": "Classified founder grants, incubators, and leadership perks will be revealed with time."
+ }
+]

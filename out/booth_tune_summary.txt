@@ -1,0 +1,5 @@
+Speaking score settings, chosen by 2-fold cross-validation across the 40 dev readers (120 clips), 21 Dec 2026 01:45; 48 settings tried, 257 s.
+  fold 1: picked window 3.2/50 Hz, dip 2 dB, band none, voicing 0.45 on the other fold; on this fold's readers: rate error 0.439 syll/s (r = 0.676), constant-rate baseline 0.572
+  fold 2: picked window 3.2/50 Hz, dip 1 dB, band 300-3000, voicing 0.45 on the other fold; on this fold's readers: rate error 0.432 syll/s (r = 0.739), constant-rate baseline 0.596
+  cross-validated rate error (mean of the two held-out folds): 0.436 syll/s against a 0.584 baseline
+Final setting, the procedure run on all 40 dev readers: window 3.2/50 Hz, dip 2 dB, band none, voicing 0.45 (rate error 0.385, r = 0.755). The published default (50, 2, none, 0.25): rate error 0.470, r = 0.626.

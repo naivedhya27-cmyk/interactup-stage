@@ -1,0 +1,137 @@
+[
+ {
+  "id": "connect-circle",
+  "name": "Connect Circle",
+  "categories": [
+   "social"
+  ],
+  "cost": "Free",
+  "costType": "free",
+  "icon": "🤍",
+  "duration": "Bi-weekly",
+  "desc": "A heartfelt peer-to-peer circle focused on emotional support, social wellness, and deep human bonds. Turning strangers into a supportive family.",
+  "details": "Curated batches of 10-12 peers sharing university experiences, life bottlenecks, and weekly wins in a safe, judgment-free virtual circle. Designed for mental wellness.",
+  "benefits": "Curated peer connects, bi-weekly online wellness catch-ups, offline social meetups, lifetime supportive friendships, 100% free.",
+  "applyUrl": "https://forms.gle/EJ5njy2RpcLyCZdo7"
+ },
+ {
+  "id": "fluency-sessions",
+  "name": "Fluency Sessions",
+  "categories": [
+   "personal"
+  ],
+  "cost": "Free Coaching",
+  "costType": "free",
+  "icon": "🗣",
+  "duration": "Weekly batches",
+  "desc": "Interactive, small-group sessions led by certified trainer Mrs. Shweta Shukla to eliminate public speaking anxiety and stage fear.",
+  "details": "Conquer speaking anxiety in structured impromptu debates. Batch size is strictly limited to 4 participants to ensure highly personalized diagnostic feedback.",
+  "benefits": "3 intensive training slots (Mon, Wed, Fri), impromptu speaking games, active body language tutoring, verified winner badges.",
+  "applyUrl": "https://forms.gle/SZy3e6jAoV2F4b1NA"
+ },
+ {
+  "id": "linkedin-branding",
+  "name": "LinkedIn Personal Branding",
+  "categories": [
+   "career"
+  ],
+  "cost": "Paid (2500 Rs)",
+  "costType": "paid",
+  "icon": "🚀",
+  "duration": "Lifetime Access",
+  "desc": "A collaborative, ego-free mastermind group to build organic LinkedIn visibility, create confident personal brands, and upskill.",
+  "details": "Unlock weekly content prompts, profile audit directories, and organic amplification lists. Requires mutual support and zero-jealousy engagement.",
+  "benefits": "Organic feed boosting support, detailed profile header audits, algorithm updates, joint mastermind sessions, lifetime career alliances.",
+  "applyUrl": "https://lnkd.in/dD9iUi76"
+ },
+ {
+  "id": "mind-nutrients",
+  "name": "Mind Nutrients",
+  "categories": [
+   "personal"
+  ],
+  "cost": "Invite Only",
+  "costType": "free",
+  "icon": "🧠",
+  "duration": "Weekly Sessions",
+  "desc": "An invite-only peer-learning network where student builders take turns teaching complex modern topics (AI, personal growth) to the group.",
+  "details": "Close-knit learning circles of 6-7 members. Every week, each member studies a new concept and teaches it in 10 minutes, forcing rapid upskilling.",
+  "benefits": "Fast-track 6 complex topics in 1 hour weekly, refine presentation skills, practice structuring thoughts, build lifelong intellectual bonds.",
+  "applyUrl": "https://forms.gle/HPDf9FKAobU9k91t7"
+ },
+ {
+  "id": "startup-group",
+  "name": "Start-Up Group",
+  "categories": [
+   "startups"
+  ],
+  "cost": "Free",
+  "costType": "free",
+  "icon": "💡",
+  "duration": "Weekly check-ins",
+  "desc": "A collaborative launchpad for early-stage student founders to tackle operational blocks, brainstorm ideas, and co-build.",
+  "details": "Commit to testing your ideas in real time. Brainstorm marketing strategies, build minimum viable products, and get support from fellow builders.",
+  "benefits": "Mentorship directories, fundraising strategy worksheets, co-founder matchmaker, active operational accountability partners.",
+  "applyUrl": "https://wa.me/918383848516?text=Hi!%20I'm%20interested%20in%20joining%20the%20InteractUp%20Start-Up%20Group."
+ },
+ {
+  "id": "blueprint-syndicate",
+  "name": "Blueprint Syndicate",
+  "categories": [
+   "startups"
+  ],
+  "cost": "Free Partner Program",
+  "costType": "free",
+  "icon": "📊",
+  "duration": "Execution-based",
+  "desc": "Join our core team as partners to collaboratively co-create, structure, and launch new community projects and initiatives.",
+  "details": "Hands-on team ownership. Dive deep into project management, team leading, visual marketing, and operations design.",
+  "benefits": "Direct core-team operations experience, premium portfolio-building projects, leadership mentorship, shaping grassroots community growth.",
+  "applyUrl": "https://forms.gle/HYiU5XBBmQqhFTzx6"
+ },
+ {
+  "id": "theatre-group",
+  "name": "Theatre & Creative Arts",
+  "categories": [
+   "social"
+  ],
+  "cost": "Free",
+  "costType": "free",
+  "icon": "🎭",
+  "duration": "Weekend practice",
+  "desc": "Our creative theatre collective built for scriptwriters, actors, and artists to express their voices and conquer speaking anxiety.",
+  "details": "Open for absolute beginners. Practice creative expression, verbal projection, and interactive storytelling through virtual script-reading rounds.",
+  "benefits": "Virtual script workshops, creative performance rounds, body language exercises, a fun and welcoming community of creatives.",
+  "applyUrl": "https://forms.gle/PW6s6u4vn4RMKpxs8"
+ },
+ {
+  "id": "interactup-social",
+  "name": "InteractUp Social",
+  "categories": [
+   "social"
+  ],
+  "cost": "Free Impact Group",
+  "costType": "free",
+  "icon": "🌱",
+  "duration": "Monthly projects",
+  "desc": "Our grassroots social welfare arm dedicated to organizing donation drives, youth mental health support, and community service.",
+  "details": "Join young changemakers to drive tangible positive impacts. Address local challenges while building deep empathy and leadership values.",
+  "benefits": "Local volunteer chapters, leadership roles, organic networking, certified community welfare badges.",
+  "applyUrl": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0"
+ },
+ {
+  "id": "weekend-sessions",
+  "name": "Weekend Active Showcases",
+  "categories": [
+   "personal"
+  ],
+  "cost": "Free Community",
+  "costType": "free",
+  "icon": "🌟",
+  "duration": "Every Weekend",
+  "desc": "Interactive weekend debates, speech contests, and open fluency rounds. Your direct gateway to the exclusive community Inner Circle.",
+  "details": "Participate in fun speaking games on Saturday & Sunday. Consistent attendance secures CV review credits, senior mentorship circles, and offline local meetups.",
+  "benefits": "Weekly speech and debate challenges, guest speaker workshops, verified winner certificates, unlock exclusive Inner Circle status.",
+  "applyUrl": "https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0"
+ }
+]

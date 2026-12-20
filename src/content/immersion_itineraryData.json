@@ -1,0 +1,38 @@
+{
+ "1": {
+  "title": "Day 1 — Arrival, Workshops & Market Kickoff",
+  "items": [
+   "Early-morning arrival in New Delhi & accommodation check-in",
+   "Orientation, icebreakers, and introductory team-building challenges",
+   "Expert-led interactive workshop & personality-based activities",
+   "Strategic competitions and initial Real Delhi Market Challenge",
+   "Evening live singer performance with interactive jamming session"
+  ]
+ },
+ "2": {
+  "title": "Day 2 — Market Mastery, Mind Games & Grand Finale",
+  "items": [
+   "Practical market-based challenge execution & team competitions",
+   "Curated mind games, technical sprints, and decision-making arenas",
+   "Guided Delhi sightseeing & city exposure across key landmarks",
+   "Open-stage student talent showcase & fun performances",
+   "Grand Finale closing ceremony with awards, prizes & InteractUp Credits"
+  ]
+ },
+ "3": {
+  "title": "Day 3 — Morning Check-Out (For 2-Day Cohorts)",
+  "items": [
+   "Accommodation check-out by 11:00 AM",
+   "Group departure with faculty cohort debrief and post-immersion pathways"
+  ]
+ },
+ "ext": {
+  "title": "Extendable Days (Day 3 to Day 7+) — Deep Immersion Modules",
+  "items": [
+   "Corporate, startup, or NCR industry visits tailored to your academic department",
+   "Extended multi-round hackathons, policy debates, or quantitative case competitions",
+   "Additional Delhi cultural & intellectual circuits (Pradhanmantri Sangrahalaya, National Museum, Dilli Haat)",
+   "Final-day Grand Finale, faculty feedback debrief, and departure"
+  ]
+ }
+}

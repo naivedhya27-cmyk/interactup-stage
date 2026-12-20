@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Bronze 2",
+  "badge": "Bronze Medal Level 2",
+  "color": "#cd7f32",
+  "class": "bronze"
+ },
+ {
+  "name": "Bronze 1",
+  "badge": "Bronze Medal Level 1",
+  "color": "#cd7f32",
+  "class": "bronze"
+ },
+ {
+  "name": "Silver 2",
+  "badge": "Silver Medal Level 2",
+  "color": "#cbd5e1",
+  "class": "silver"
+ },
+ {
+  "name": "Silver 1",
+  "badge": "Silver Medal Level 1",
+  "color": "#cbd5e1",
+  "class": "silver"
+ },
+ {
+  "name": "Gold 2",
+  "badge": "Gold Medal Level 2",
+  "color": "#eab308",
+  "class": "gold"
+ },
+ {
+  "name": "Gold 1",
+  "badge": "Gold Medal Level 1 (Max)",
+  "color": "#eab308",
+  "class": "gold"
+ }
+]
